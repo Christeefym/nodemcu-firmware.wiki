@@ -1,4 +1,4 @@
-*[[Instruction]]
+* Instruction
  * [[Instruction]]
 *[[Burn Firmware]]
  * [[Burn Firmware]]
